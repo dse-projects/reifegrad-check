@@ -2,7 +2,7 @@
 
 **Ein CRM zeigt, was der Vertrieb eingetragen hat. Dieses Tool prüft die Einstufung zusätzlich von außen.**
 
-**[→ Direkt im Browser ausprobieren](https://DEIN-GITHUB-NAME.github.io/reifegrad-check/)**
+**[→ Direkt im Browser ausprobieren](https://dse-projects.github.io/reifegrad-check/)**
 
 > **Vorab:** Dies ist ein bewusst kleines, schnell erstelltes und harmloses Beispiel, mit Claude gebaut, mit anonymisierten Anlagendaten und erfundenen CRM-Angaben. Das Tool selbst ist Nebensache. Es veranschaulicht einen Ansatz.
 
